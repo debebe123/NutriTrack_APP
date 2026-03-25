@@ -85,3 +85,4 @@ uvicorn app:app --reload
 ✅ Works on phone, tablet, PC  
 ✅ FastAPI auto-docs at `/docs`  
 "# NutriTrack_APP" 
+"# NutriTracker_APP" 
