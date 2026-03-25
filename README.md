@@ -86,3 +86,4 @@ uvicorn app:app --reload
 ✅ FastAPI auto-docs at `/docs`  
 "# NutriTrack_APP" 
 "# NutriTracker_APP" 
+"# NutriTracker_APP" 
